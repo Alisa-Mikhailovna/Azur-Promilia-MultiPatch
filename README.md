@@ -15,7 +15,7 @@ A lightweight Windows patcher that adds **Indonesian** and **English** translati
   - **Full Mode (Default):** Applies the complete translation and all selected mods. Start the game using the **Launch Game** button in the patcher.
   - **Launcher-Safe Mode:** Applies only safe files so you can launch the game directly from the official Yostar Launcher.
 - **Optional Mods (`Mods` Tab)**
-  - **English Graphic Replacement:** Replaces Japanese achievement banner images with English text.
+  - **English Graphic Replacement:** Replaces 89 Japanese Achievement, Event & UI banner images with English text.
   - **Motion-Sickness Mods:**
     - *Disable Motion Blur* *(Full Mode)*
     - *Disable Radial Blur* *(Full Mode)*

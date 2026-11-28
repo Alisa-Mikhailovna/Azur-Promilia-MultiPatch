@@ -1,36 +1,36 @@
 {
   "schema": 1,
-  "sequence": 1795884234145,
+  "sequence": 1795889783439,
   "state": "ready",
-  "minimum_patcher": "0.1.0",
-  "latest_patcher": "0.1.0",
+  "minimum_patcher": "0.2.0",
+  "latest_patcher": "0.2.0",
   "patcher_url": "https://github.com/Alisa-Mikhailovna/Azur-Promilia-MultiPatch/releases/latest",
   "packs": {
     "en": {
       "code": "en",
       "name": "English",
       "native_name": "English",
-      "version": "jp-3219598",
-      "description": "English translation pack (from azur-promilia-english-patch)",
-      "url": "https://github.com/Alisa-Mikhailovna/Azur-Promilia-MultiPatch/releases/download/data-v1/en-data.zip",
-      "size": 8167212,
-      "sha256": "c20a66255919ee476cc4bfbea4eee70f5a1c2bfe5e379abd08bc74fca2be01ae",
+      "version": "2.0.0-3273853",
+      "description": "English translation pack (72,190 entries, 89 textures & UI layout adjustments)",
+      "url": "https://github.com/Alisa-Mikhailovna/Azur-Promilia-MultiPatch/releases/download/data-v2/en-data.zip",
+      "size": 12610817,
+      "sha256": "e0f4b0fcd60dee64a91dd5564aca2483092e2c4a031c30c308465cc6fdaa6584",
       "files": {
         "meta.json": {
-          "size": 298,
-          "sha256": "7b1e1ad6d7a0d72a299f7669d74d3c877c313c5daff8133bb03a8adb2ef7dd11"
+          "size": 320,
+          "sha256": "da65ff86b0ecd89f0c66c734e009adc5b9fcc3c831c536ea0f947db79da5bf5e"
         },
         "english.catalog.json.gz": {
-          "size": 8118385,
-          "sha256": "4a0a18a41757b6f9c489e12e3d9563f9571debf38d0d829aa4b00a098e3702a7"
+          "size": 12565251,
+          "sha256": "a0ebccfc835c609bc5a9efdba109dfe0b35fed38069d9b1a87764b942c79afcd"
         },
         "mapping.json": {
-          "size": 262412,
-          "sha256": "4e28fb19a602336a9a86311a4ff9ce6ee6a465c055d2aa0074fe8f57af9e3907"
+          "size": 258254,
+          "sha256": "8e707503a4df82e0cbf75d5e77bc591f4f25f5c0ac41845bb081dc32d6d8777b"
         },
         "news.catalog.json": {
-          "size": 45408,
-          "sha256": "cb2253026d1da3112e420f807b1c121584c90f568ef47c65e297a4b5cf870b95"
+          "size": 55447,
+          "sha256": "64e38de13d3fbf5da54d1e20deb11d452677097b65145189ae44a9b70c5b23fa"
         }
       }
     },
@@ -38,27 +38,27 @@
       "code": "id",
       "name": "Indonesian",
       "native_name": "Indonesian",
-      "version": "jp-3219598-id1",
-      "description": "Indonesian translation pack (72,216 entries + UI layout adjustments)",
-      "url": "https://github.com/Alisa-Mikhailovna/Azur-Promilia-MultiPatch/releases/download/data-v1/id-data.zip",
-      "size": 7986234,
-      "sha256": "182e792c7260f239f06e01640bbb5afe7b75b4ec26145120fc76fc620e335e03",
+      "version": "2.0.0-3273853",
+      "description": "Indonesian translation pack (72,190 entries, 89 textures & UI layout adjustments)",
+      "url": "https://github.com/Alisa-Mikhailovna/Azur-Promilia-MultiPatch/releases/download/data-v2/id-data.zip",
+      "size": 12418453,
+      "sha256": "ade3a5cbc46290b81a509407444da35504e47b9718f2c94139f87764c6b983de",
       "files": {
         "meta.json": {
-          "size": 312,
-          "sha256": "9e14394288edda6aafea5e3e92914a97bd5d43e75d0f7ca1ed783b88f352b3d7"
+          "size": 324,
+          "sha256": "87ac1027bdf590b4704c72ae943c75ace7651cfc69f2573ce828bdfb8a68c474"
         },
         "id.catalog.json.gz": {
-          "size": 7931881,
-          "sha256": "407df3c9538c26e2c8ec0b652d87caee8439353b75cb8c603eb73850e0a57905"
+          "size": 12363001,
+          "sha256": "63b6c96a8f338496bb1daf29df605ef2d6df0d782619b8918b7fafd6b2b1d25a"
         },
         "mapping.json": {
-          "size": 249306,
-          "sha256": "bce7e8bcf7489b2d9de51dc490e98880e5bdfa3d2b63011409e720918cf2047c"
+          "size": 260384,
+          "sha256": "1c8097840f4489a25123a7d7d1a72819068f0828ee294b74ec8e5f9a2237dbd5"
         },
         "news.catalog.json": {
-          "size": 83866,
-          "sha256": "2ef11b1f9d647c95588aedcbfa8d22515863d79e0a12b619afc2b994830a7258"
+          "size": 102895,
+          "sha256": "b980e7ac7a91580969ddbab4ff5d8c9a1162572d9ae550005157ccfc073e1b54"
         }
       }
     }
