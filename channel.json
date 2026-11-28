@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "sequence": 1795882837145,
+  "sequence": 1795884234145,
   "state": "ready",
   "minimum_patcher": "0.1.0",
   "latest_patcher": "0.1.0",
@@ -13,8 +13,8 @@
       "version": "jp-3219598",
       "description": "English translation pack (from azur-promilia-english-patch)",
       "url": "https://github.com/Alisa-Mikhailovna/Azur-Promilia-MultiPatch/releases/download/data-v1/en-data.zip",
-      "size": 8166553,
-      "sha256": "8648847cc7fdf74f452b191dca2131e4f9a600b57f06dca28868e31d28f21273",
+      "size": 8167212,
+      "sha256": "c20a66255919ee476cc4bfbea4eee70f5a1c2bfe5e379abd08bc74fca2be01ae",
       "files": {
         "meta.json": {
           "size": 298,
@@ -25,8 +25,8 @@
           "sha256": "4a0a18a41757b6f9c489e12e3d9563f9571debf38d0d829aa4b00a098e3702a7"
         },
         "mapping.json": {
-          "size": 247326,
-          "sha256": "b8f2fc48466e2fda64f507ac862d35a65797fa7261dfb278b31dc8b5be152fce"
+          "size": 262412,
+          "sha256": "4e28fb19a602336a9a86311a4ff9ce6ee6a465c055d2aa0074fe8f57af9e3907"
         },
         "news.catalog.json": {
           "size": 45408,
