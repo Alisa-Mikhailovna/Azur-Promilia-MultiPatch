@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "sequence": 1795882837145,
+  "state": "ready",
+  "minimum_patcher": "0.1.0",
+  "latest_patcher": "0.1.0",
+  "patcher_url": "https://github.com/Alisa-Mikhailovna/Azur-Promilia-MultiPatch/releases/latest",
+  "packs": {
+    "en": {
+      "code": "en",
+      "name": "English",
+      "native_name": "English",
+      "version": "jp-3219598",
+      "description": "English translation pack (from azur-promilia-english-patch)",
+      "url": "https://github.com/Alisa-Mikhailovna/Azur-Promilia-MultiPatch/releases/download/data-v1/en-data.zip",
+      "size": 8166553,
+      "sha256": "8648847cc7fdf74f452b191dca2131e4f9a600b57f06dca28868e31d28f21273",
+      "files": {
+        "meta.json": {
+          "size": 298,
+          "sha256": "7b1e1ad6d7a0d72a299f7669d74d3c877c313c5daff8133bb03a8adb2ef7dd11"
+        },
+        "english.catalog.json.gz": {
+          "size": 8118385,
+          "sha256": "4a0a18a41757b6f9c489e12e3d9563f9571debf38d0d829aa4b00a098e3702a7"
+        },
+        "mapping.json": {
+          "size": 247326,
+          "sha256": "b8f2fc48466e2fda64f507ac862d35a65797fa7261dfb278b31dc8b5be152fce"
+        },
+        "news.catalog.json": {
+          "size": 45408,
+          "sha256": "cb2253026d1da3112e420f807b1c121584c90f568ef47c65e297a4b5cf870b95"
+        }
+      }
+    },
+    "id": {
+      "code": "id",
+      "name": "Indonesian",
+      "native_name": "Indonesian",
+      "version": "jp-3219598-id1",
+      "description": "Indonesian translation pack (72,216 entries + UI layout adjustments)",
+      "url": "https://github.com/Alisa-Mikhailovna/Azur-Promilia-MultiPatch/releases/download/data-v1/id-data.zip",
+      "size": 7986234,
+      "sha256": "182e792c7260f239f06e01640bbb5afe7b75b4ec26145120fc76fc620e335e03",
+      "files": {
+        "meta.json": {
+          "size": 312,
+          "sha256": "9e14394288edda6aafea5e3e92914a97bd5d43e75d0f7ca1ed783b88f352b3d7"
+        },
+        "id.catalog.json.gz": {
+          "size": 7931881,
+          "sha256": "407df3c9538c26e2c8ec0b652d87caee8439353b75cb8c603eb73850e0a57905"
+        },
+        "mapping.json": {
+          "size": 249306,
+          "sha256": "bce7e8bcf7489b2d9de51dc490e98880e5bdfa3d2b63011409e720918cf2047c"
+        },
+        "news.catalog.json": {
+          "size": 83866,
+          "sha256": "2ef11b1f9d647c95588aedcbfa8d22515863d79e0a12b619afc2b994830a7258"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+dist_release/
+*.exe
+*.zip
+SHA256SUMS.txt
