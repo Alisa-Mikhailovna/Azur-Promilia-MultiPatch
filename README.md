@@ -20,6 +20,7 @@ A lightweight Windows patcher that adds **Indonesian** and **English** translati
     - *Disable Motion Blur* *(Full Mode)*
     - *Disable Radial Blur* *(Full Mode)*
     - *Disable Shared Camera Shake* *(Full Mode)*
+    - *Disable Camera Smoothing* *(Launcher-Safe)*
   - **Disable TAA:** Turns off temporal anti-aliasing for a sharper image *(Full Mode)*.
   - **Async Shaders (DX11):** Experimental shader loading tweak *(Full Mode; disable if crashes occur)*.
   - **No Camera Fade + Wider Pitch:** Keeps your character visible when zooming in closely and expands vertical camera tilt *(Launcher-Safe)*.
