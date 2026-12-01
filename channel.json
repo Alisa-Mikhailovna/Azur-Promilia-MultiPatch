@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "sequence": 1796136325310,
+  "sequence": 1796137877611,
   "state": "ready",
   "minimum_patcher": "0.2.3",
-  "latest_patcher": "0.2.4",
+  "latest_patcher": "0.2.5",
   "patcher_url": "https://github.com/Alisa-Mikhailovna/Azur-Promilia-MultiPatch/releases/latest",
   "packs": {
     "en": {
